@@ -1,12 +1,13 @@
 {
-  "versao": "1.8.0",
-  "data": "2026-11-02",
+  "versao": "1.9.0",
+  "data": "2026-12-05",
   "novidades": [
-    "Manter conectado neste aparelho por 30 dias (o login não cai quando o computador reinicia)",
-    "Aparelhos conectados: veja e desconecte celulares e computadores",
-    "Aviso quando o endereço do computador na rede muda",
-    "Botão Desligar o sistema dentro do sistema"
+    "Treinos: monte o treino de cada aluno por divisões (A, B, C…), imprima ou envie pelo WhatsApp",
+    "Modelos de treino para usar com vários alunos",
+    "Novo perfil Professor: monta e altera treinos",
+    "Pedidos do professor ao administrador (apagar treino, exercícios), tudo na Auditoria",
+    "Correção na impressão das páginas do sistema"
   ],
-  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.8.0/Instalar-Gestao-do-Estudio.exe",
-  "sha256": "ce508c6f7ec155ee1c94235517370075bf4894a7d1c2c8eea112c73e07d412bb"
+  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.9.0/Instalar-Gestao-do-Estudio.exe",
+  "sha256": "3a007092abbedb0f6f17c7dd5ffcd56f29c6ed475c763fadd4c66be4f44ec9af"
 }
