@@ -1,13 +1,12 @@
 {
-  "versao": "1.9.0",
-  "data": "2026-12-05",
+  "versao": "1.10.0",
+  "data": "2026-12-12",
   "novidades": [
-    "Treinos: monte o treino de cada aluno por divisões (A, B, C…), imprima ou envie pelo WhatsApp",
-    "Modelos de treino para usar com vários alunos",
-    "Novo perfil Professor: monta e altera treinos",
-    "Pedidos do professor ao administrador (apagar treino, exercícios), tudo na Auditoria",
-    "Correção na impressão das páginas do sistema"
+    "Exercícios com animação e dica de como fazer (45 exercícios já vêm prontos)",
+    "Vídeo do YouTube tocando dentro do treino",
+    "Anexar GIF ou vídeo gravado no estúdio a cada exercício (administrador)",
+    "Treino enviado pelo WhatsApp leva o link do vídeo"
   ],
-  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.9.0/Instalar-Gestao-do-Estudio.exe",
-  "sha256": "3a007092abbedb0f6f17c7dd5ffcd56f29c6ed475c763fadd4c66be4f44ec9af"
+  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.10.0/Instalar-Gestao-do-Estudio.exe",
+  "sha256": "d6ebe8b72472ca305fbfe44c63c4445cac90560b2820b43fdded2bac99c44042"
 }

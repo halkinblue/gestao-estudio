@@ -2,7 +2,7 @@
 
 Sistema de gestão para estúdios, academias e studios de treino: vendas, planos, clientes, estoque, agenda, cobrança pelo WhatsApp, relatórios e rede de unidades. Roda no Windows, com banco de dados incluído, e pode ser usado no celular pelo Wi-Fi.
 
-**Versão atual: 1.9.0**
+**Versão atual: 1.10.0**
 
 ## Baixar e instalar
 
@@ -11,6 +11,15 @@ Sistema de gestão para estúdios, academias e studios de treino: vendas, planos
 3. Siga as telas: nome do negócio, administrador, serviços e backup.
 
 **Já usa o sistema?** Rode o instalador novo normalmente: ele atualiza e mantém todos os dados. A partir da 1.7.0, o próprio sistema avisa quando houver versão nova e atualiza com o botão **Atualizar agora**.
+
+## Novidades da versão 1.10.0
+
+- **Como fazer cada exercício:** os exercícios que vêm com o sistema agora têm animação e uma dica de execução. Toque em "ver como fazer" no treino.
+- **Vídeo do YouTube:** cole o link no exercício e o vídeo toca dentro do sistema.
+- **Seu próprio vídeo:** o administrador pode anexar um GIF, foto ou vídeo curto (até 5 MB) gravado no estúdio. Ele aparece no lugar da animação padrão e entra no backup.
+- O treino enviado pelo WhatsApp leva o link do vídeo.
+
+As animações padrão foram feitas a partir das fotos do [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (domínio público).
 
 ## Novidades da versão 1.9.0
 
