@@ -2,7 +2,7 @@
 
 Sistema de gestão para estúdios, academias e studios de treino: vendas, planos, clientes, estoque, agenda, cobrança pelo WhatsApp, relatórios e rede de unidades. Roda no Windows, com banco de dados incluído, e pode ser usado no celular pelo Wi-Fi.
 
-**Versão atual: 1.12.0**
+**Versão atual: 1.12.1**
 
 ## Baixar e instalar
 
@@ -11,6 +11,12 @@ Sistema de gestão para estúdios, academias e studios de treino: vendas, planos
 3. Siga as telas: nome do negócio, administrador, serviços e backup.
 
 **Já usa o sistema?** Rode o instalador novo normalmente: ele atualiza e mantém todos os dados. A partir da 1.7.0, o próprio sistema avisa quando houver versão nova e atualiza com o botão **Atualizar agora**.
+
+## Novidades da versão 1.12.1
+
+- O aviso de versão nova aparece sozinho: o sistema confere ao ligar, a cada 6 horas e quando o administrador abre o Início.
+- Botão **"⟳ Verificar atualizações"** no rodapé do menu, para conferir na hora.
+- Quem está na 1.11.0 ou 1.12.0: para o primeiro aviso aparecer, clique uma vez em "Verificar atualizações" (a partir da 1.12.1) ou abra `http://localhost:3210/api/atualizacao?conferir=1` logado como administrador e volte ao Início.
 
 ## Novidades da versão 1.12.0
 
