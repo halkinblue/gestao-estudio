@@ -1,12 +1,13 @@
 {
-  "versao": "1.10.0",
-  "data": "2026-12-12",
+  "versao": "1.11.0",
+  "data": "2026-12-15",
   "novidades": [
-    "Exercícios com animação e dica de como fazer (45 exercícios já vêm prontos)",
-    "Vídeo do YouTube tocando dentro do treino",
-    "Anexar GIF ou vídeo gravado no estúdio a cada exercício (administrador)",
-    "Treino enviado pelo WhatsApp leva o link do vídeo"
+    "Ajuda dentro do sistema, com passo a passo de cada tela e botão ? em todas as telas",
+    "Serviços separados de Produtos e estoque",
+    "Unidade de medida nos produtos (unidade, quilo, litro...) e tamanho opcional",
+    "Excluir serviço ou produto",
+    "Próximas atualizações leves, em segundos, direto do GitHub"
   ],
-  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.10.0/Instalar-Gestao-do-Estudio.exe",
-  "sha256": "d6ebe8b72472ca305fbfe44c63c4445cac90560b2820b43fdded2bac99c44042"
+  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.11.0/Instalar-Gestao-do-Estudio.exe",
+  "sha256": "3d6122d97ef1c49e24ab15c0d5477cc72eb81451242d49315c7026d92c72affb"
 }
