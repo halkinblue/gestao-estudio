@@ -6,8 +6,8 @@
     "42 exercícios novos com animação e dica (adutora, cadeira flexora, hack, voador, tríceps corda…): agora são 87",
     "Atualização leve: troca em poucos segundos"
   ],
-  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.11.0/Instalar-Gestao-do-Estudio.exe",
-  "sha256": "3d6122d97ef1c49e24ab15c0d5477cc72eb81451242d49315c7026d92c72affb",
+  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.12.0/Instalar-Gestao-do-Estudio.exe",
+  "sha256": "331652821fb91be2011ca1c8f6c58666cb455b3be6799e5a0105f88a01872d81",
   "pacote": "https://raw.githubusercontent.com/halkinblue/gestao-estudio/main/pacotes/app-1.12.0.vhpkg",
   "pacote_sha256": "cc28010dccaf285c653b21341ef3caf806da572b5bf35ac0db3bca3abe97a49a",
   "pacote_minimo": "1.11.0",
