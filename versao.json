@@ -6,8 +6,8 @@
     "Botão \"Verificar atualizações\" no rodapé do menu",
     "Inclui a 1.12.0: sistema sempre limpo e 87 exercícios com animação"
   ],
-  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.12.0/Instalar-Gestao-do-Estudio.exe",
-  "sha256": "331652821fb91be2011ca1c8f6c58666cb455b3be6799e5a0105f88a01872d81",
+  "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.12.1/Instalar-Gestao-do-Estudio.exe",
+  "sha256": "11da3a90a910914abe2f4e3ae4d6cecb9619c85bea3a9c7b5c94fec4c4ee6cf0",
   "pacote": "https://raw.githubusercontent.com/halkinblue/gestao-estudio/main/pacotes/app-1.12.1.vhpkg",
   "pacote_sha256": "61bdc2618aab946fb58d2ddf99d07014966e19b0d06441663abdc48bb549a2e5",
   "pacote_minimo": "1.11.0",
