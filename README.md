@@ -2,7 +2,7 @@
 
 Sistema de gestão para estúdios, academias e studios de treino: vendas, planos, clientes, estoque, agenda, cobrança pelo WhatsApp, relatórios e rede de unidades. Roda no Windows, com banco de dados incluído, e pode ser usado no celular pelo Wi-Fi.
 
-**Versão atual: 1.12.1**
+**Versão atual: 1.13.0**
 
 ## Baixar e instalar
 
@@ -11,6 +11,16 @@ Sistema de gestão para estúdios, academias e studios de treino: vendas, planos
 3. Siga as telas: nome do negócio, administrador, serviços e backup.
 
 **Já usa o sistema?** Rode o instalador novo normalmente: ele atualiza e mantém todos os dados. A partir da 1.7.0, o próprio sistema avisa quando houver versão nova e atualiza com o botão **Atualizar agora**.
+
+## Novidades da versão 1.13.0
+
+- Avaliação física na ficha do aluno: peso, altura, % de gordura (digitado), massa magra e massa gorda em kg, IMC, 10 circunferências e fotos de frente, lado e costas, com gráficos de evolução.
+- PDF de evolução com a logo, tabela antes × agora com a diferença, gráficos e fotos lado a lado.
+- Anamnese com PAR-Q (7 perguntas) e perguntas extras que o administrador edita. Resposta "sim" gera aviso na ficha e ao montar o treino.
+- Termo de responsabilidade com texto editável: imprimir para assinar no papel ou assinar com o dedo no celular/tablet.
+- Horários fixos: grade semanal com vagas por horário, definida pelo administrador ou professor, e os alunos de cada horário na Agenda.
+- Cobrança com Pix fixo (código QR e copia e cola, sem taxa) nos pagamentos pendentes, e "Baixar PDF" no recibo e na cobrança.
+- Avaliação, anamnese e fotos são vistas só pelo administrador e pelo professor.
 
 ## Novidades da versão 1.12.1
 

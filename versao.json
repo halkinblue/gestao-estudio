@@ -1,15 +1,18 @@
 {
-  "versao": "1.12.1",
-  "data": "2026-12-15",
+  "versao": "1.13.0",
+  "data": "2026-12-28",
   "novidades": [
-    "O aviso de versão nova passa a aparecer sozinho (o sistema confere ao ligar, a cada 6 horas e ao abrir o Início)",
-    "Botão \"Verificar atualizações\" no rodapé do menu",
-    "Inclui a 1.12.0: sistema sempre limpo e 87 exercícios com animação"
+    "Avaliação física na ficha do aluno: peso, % de gordura, massa magra e gorda, circunferências, fotos e gráficos de evolução",
+    "PDF de evolução com tabela antes × agora, gráficos e fotos",
+    "Anamnese com PAR-Q e perguntas editáveis, com aviso de saúde na ficha e no treino",
+    "Termo de responsabilidade para imprimir ou assinar no celular/tablet",
+    "Horários fixos dos alunos com vagas por horário, mostrados na Agenda",
+    "Cobrança com Pix (código QR e copia e cola) e PDF do recibo e da cobrança"
   ],
   "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.12.1/Instalar-Gestao-do-Estudio.exe",
   "sha256": "11da3a90a910914abe2f4e3ae4d6cecb9619c85bea3a9c7b5c94fec4c4ee6cf0",
-  "pacote": "https://raw.githubusercontent.com/halkinblue/gestao-estudio/main/pacotes/app-1.12.1.vhpkg",
-  "pacote_sha256": "61bdc2618aab946fb58d2ddf99d07014966e19b0d06441663abdc48bb549a2e5",
+  "pacote": "https://raw.githubusercontent.com/halkinblue/gestao-estudio/main/pacotes/app-1.13.0.vhpkg",
+  "pacote_sha256": "a2c2fab7bf6b41c4e877e7481b9460651108cd09aac1bdd340b2045ad9d04102",
   "pacote_minimo": "1.11.0",
   "requer_instalador": false
 }
