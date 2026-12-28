@@ -1,18 +1,17 @@
 {
-  "versao": "1.13.0",
+  "versao": "1.14.0",
   "data": "2026-12-28",
   "novidades": [
-    "Avaliação física na ficha do aluno: peso, % de gordura, massa magra e gorda, circunferências, fotos e gráficos de evolução",
-    "PDF de evolução com tabela antes × agora, gráficos e fotos",
-    "Anamnese com PAR-Q e perguntas editáveis, com aviso de saúde na ficha e no treino",
-    "Termo de responsabilidade para imprimir ou assinar no celular/tablet",
-    "Horários fixos dos alunos com vagas por horário, mostrados na Agenda",
-    "Cobrança com Pix (código QR e copia e cola) e PDF do recibo e da cobrança"
+    "Débito automático pelo Mercado Pago: modo gratuito (marcar na ficha) e modo integrado pela API (o sistema cria a cobrança no cartão do aluno e marca sozinho o que foi pago)",
+    "Pausar, reativar e cancelar o débito automático pela ficha do aluno",
+    "Nova tela Integrações: Mercado Pago, Pix fixo, WhatsApp e atualizações num só lugar",
+    "Ajuda com o passo a passo para pegar a chave do Mercado Pago",
+    "Inclui a 1.13.0: avaliação física, anamnese, termo, horários fixos e Pix com QR na cobrança"
   ],
   "download": "https://github.com/halkinblue/gestao-estudio/releases/download/v1.12.1/Instalar-Gestao-do-Estudio.exe",
   "sha256": "11da3a90a910914abe2f4e3ae4d6cecb9619c85bea3a9c7b5c94fec4c4ee6cf0",
-  "pacote": "https://raw.githubusercontent.com/halkinblue/gestao-estudio/main/pacotes/app-1.13.0.vhpkg",
-  "pacote_sha256": "a2c2fab7bf6b41c4e877e7481b9460651108cd09aac1bdd340b2045ad9d04102",
+  "pacote": "https://raw.githubusercontent.com/halkinblue/gestao-estudio/main/pacotes/app-1.14.0.vhpkg",
+  "pacote_sha256": "8259054880dfd814e3cca30ef8bbb493e918e59539ee4a5528d618c4bcd17659",
   "pacote_minimo": "1.11.0",
   "requer_instalador": false
 }

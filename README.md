@@ -2,7 +2,7 @@
 
 Sistema de gestão para estúdios, academias e studios de treino: vendas, planos, clientes, estoque, agenda, cobrança pelo WhatsApp, relatórios e rede de unidades. Roda no Windows, com banco de dados incluído, e pode ser usado no celular pelo Wi-Fi.
 
-**Versão atual: 1.13.0**
+**Versão atual: 1.14.0**
 
 ## Baixar e instalar
 
@@ -11,6 +11,14 @@ Sistema de gestão para estúdios, academias e studios de treino: vendas, planos
 3. Siga as telas: nome do negócio, administrador, serviços e backup.
 
 **Já usa o sistema?** Rode o instalador novo normalmente: ele atualiza e mantém todos os dados. A partir da 1.7.0, o próprio sistema avisa quando houver versão nova e atualiza com o botão **Atualizar agora**.
+
+## Novidades da versão 1.14.0
+
+- Débito automático pelo Mercado Pago, em dois modos: gratuito (só marca na ficha que o aluno paga no automático) e integrado pela API (o sistema cria a assinatura no cartão do aluno, manda o link, confere a cada 30 minutos e marca sozinho o que foi pago, quitando a pendência ou renovando o plano).
+- Pausar, reativar e cancelar o débito pela ficha; ao cancelar uma assinatura, o sistema pergunta se cancela também o débito.
+- Nova tela Integrações (administrador): chave do Mercado Pago com teste de conexão, Pix fixo, configuração do WhatsApp e informações de atualização.
+- Forma de pagamento "Mercado Pago (automático)".
+- Ajuda com o passo a passo para pegar a chave de acesso do Mercado Pago.
 
 ## Novidades da versão 1.13.0
 
